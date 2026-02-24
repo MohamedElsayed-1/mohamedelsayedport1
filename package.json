@@ -1,0 +1,10 @@
+{
+  "name": "mohamed-elsayed-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futuristic personal portfolio website for Media Production Influencer Mohamed Elsayed.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
+
